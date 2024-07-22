@@ -2,8 +2,6 @@
 
 - asdfasdfasdfasdfasdf
 asdfasdfasdf
-asdfasdfasdfasdfasdfasdfasdfasdfasdf
-asdf   
   qerqwerqwerqwer
 qwerqwer
 qwerqwerqwerqwerqwerqwerqwerqwer
